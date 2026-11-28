@@ -20,6 +20,7 @@ header {
     color: white;
     padding: 20px 30px;
 }
+
 .logo {
     display: flex;
     align-items: center;
@@ -87,10 +88,12 @@ button {
     background-color: blueviolet;
     color: white;
 }
+
 .SEDWUUD {
     display: flex;
     gap: 10px;
 }
+
 
 .SEDWUUD p {
     background-color: white;
